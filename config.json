@@ -1,0 +1,17 @@
+{
+  "manifest_path": "data/manifest.csv",
+  "images_dir": "data/images",
+  "artists_path": "data/artists.csv",
+  "members_path": "data/members.csv",
+  "output_dir": "output",
+  "exception_dir": "output/exceptions",
+  "state_dir": "output/state",
+  "batch": "",
+  "min_width": 1920,
+  "min_height": 1080,
+  "allowed_formats": ["png", "jpeg", "gif"],
+  "retry_count": 3,
+  "max_exception_ratio": 1.0,
+  "dry_run": false,
+  "scan_delay_ms": 0
+}
